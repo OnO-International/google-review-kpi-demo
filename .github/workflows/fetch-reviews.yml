@@ -1,0 +1,18 @@
+name: 毎日 Google口コミ取得
+
+on:
+  schedule:
+    # 毎日 午前10時（日本時間）= UTC 01:00
+    - cron: '0 1 * * *'
+  workflow_dispatch: # 手動実行ボタン
+
+jobs:
+  fetch-reviews:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Google口コミデータを取得
+        run: |
+          curl -X POST \
+            -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}" \
+            -H "Content-Type: application/json" \
+            "${{ secrets.APP_URL }}/api/fetch-reviews"

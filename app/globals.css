@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* 常にライトモード固定 */
+:root {
+  color-scheme: light;
+}
+
+body {
+  background-color: #f9fafb !important;
+  color: #111827 !important;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* 入力フォームのテキストを常に黒に */
+input, textarea, select {
+  color: #111827 !important;
+  background-color: #ffffff !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #9ca3af !important;
+}
