@@ -7,3 +7,5 @@ node_modules/
 ._*
 .claude/
 tsconfig.tsbuildinfo
+.env.review-kpi
+.env.*.kpi
